@@ -4,7 +4,8 @@
         {
             "label": "Run PongRL",
             "type": "shell",
-            "command": "python",
+            "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+            "args": ["${workspaceFolder}\\RL\\train.py"],
             "group": {
                 "kind": "build",
                 "isDefault": true

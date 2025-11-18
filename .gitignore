@@ -2,4 +2,5 @@ runs
 models
 *.pyc
 .venv
+.vscode
 
